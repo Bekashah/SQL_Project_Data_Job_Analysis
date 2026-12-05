@@ -1,4 +1,4 @@
-# Data Analyst Job Market Analysis in 2023
+# Data Analyst Job Market Analysis
 What does it take to land a top-paying data analyst job? This project
 explores the best-paying roles, the skills employers ask for most, and the
 sweet spot where in-demand skills also command high salaries.
