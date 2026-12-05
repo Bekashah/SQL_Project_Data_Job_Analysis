@@ -8,7 +8,8 @@ SQL queries? Check them out here: [project_sql folder](/project_sql/)
 
 Landing a data analyst job is hard when you don't know which roles pay well or which skills to learn first. I built this project to answer those questions with real job posting data instead of guesswork, so that I and other job seekers can focus on the skills that matter most.
 
-The data comes from [source, e.g. a SQL course dataset] and includes job titles, salaries, locations, and the skills each posting requires. I used SQL to query it and find which jobs pay the most, which skills employers ask for most often, and which skills offer the best mix of demand and salary.
+The data comes from Luke Barousse's [SQL for Data Analytics course](https://www.lukebarousse.com/sql). It contains real job postings from 2023, including job titles, salaries, locations, and the skills each role requires. I loaded it into PostgreSQL and queried it for this project.
+
 
 ### The questions I wanted to answer through my SQL queries were:
 
